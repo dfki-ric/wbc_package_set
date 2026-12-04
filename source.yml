@@ -12,7 +12,7 @@ version_control:
         - $AUTOPROJ_SOURCE_DIR/patches/qpSWIFT.patch
       
     - control/orogen/wbc:
-      github: ARC-OPT/orogen-wbc.git
+      github: dfki-ric/orogen-wbc.git
       branch: master
       
     - control/proxqp:
