@@ -20,12 +20,12 @@ version_control:
       with_submodules: true
       
     - control/orogen/ctrl_lib:
-      github: ARC-OPT/orogen-ctrl_lib.git
+      github: dfki-ric/orogen-ctrl_lib.git
       branch: master
 
-    - gui/wbc_gui:
-      github: ARC-OPT/wbc_gui.git
-      branch: master
+      #- gui/wbc_gui:
+      #  github: ARC-OPT/wbc_gui.git
+      #  branch: master
 
     - control/qpOASES:
       github: coin-or/qpOASES

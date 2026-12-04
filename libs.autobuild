@@ -28,7 +28,7 @@ cmake_package 'control/rbdl' do |pkg|
 end
 
 # Tools and gui's
-cmake_package 'gui/wbc_gui' do |pkg|
-  Autoproj.env_add_path 'RUBYLIB', File.join(pkg.srcdir, 'lib/wbc_status_gui')
-  Autoproj.env_add_path 'RUBYLIB', File.join(pkg.srcdir, 'lib/wbc_ctrl_gui')
-end
+#cmake_package 'gui/wbc_gui' do |pkg|
+#  Autoproj.env_add_path 'RUBYLIB', File.join(pkg.srcdir, 'lib/wbc_status_gui')
+#  Autoproj.env_add_path 'RUBYLIB', File.join(pkg.srcdir, 'lib/wbc_ctrl_gui')
+#end
